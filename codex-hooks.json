@@ -1,0 +1,36 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "python3 ~/.codex/cc-notify/cc-notify-codex-hook.py stop" }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "open -g 'hammerspoon://cc-notify-codex-wait'" }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "python3 ~/.codex/cc-notify/cc-notify-codex-hook.py post-tool-use" }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "python3 ~/.codex/cc-notify/cc-notify-codex-hook.py clear" }
+        ]
+      }
+    ]
+  }
+}

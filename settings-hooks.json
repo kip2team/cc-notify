@@ -4,7 +4,7 @@
       {
         "matcher": "",
         "hooks": [
-          { "type": "command", "command": "open -g 'hammerspoon://claude-done'" }
+          { "type": "command", "command": "open -g 'hammerspoon://cc-notify-claude-done'" }
         ]
       }
     ],
@@ -12,7 +12,7 @@
       {
         "matcher": "permission_prompt|idle_prompt|elicitation_dialog",
         "hooks": [
-          { "type": "command", "command": "open -g 'hammerspoon://claude-wait'" }
+          { "type": "command", "command": "open -g 'hammerspoon://cc-notify-claude-wait'" }
         ]
       }
     ],
@@ -20,7 +20,7 @@
       {
         "matcher": "",
         "hooks": [
-          { "type": "command", "command": "open -g 'hammerspoon://claude-clear'" }
+          { "type": "command", "command": "open -g 'hammerspoon://cc-notify-claude-clear'" }
         ]
       }
     ]

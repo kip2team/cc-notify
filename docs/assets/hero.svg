@@ -1,0 +1,48 @@
+<svg width="1280" height="520" viewBox="0 0 1280 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">cc-notify preview</title>
+  <desc id="desc">A macOS desktop preview showing AI task notification borders for waiting, completed, and error states.</desc>
+  <rect width="1280" height="520" rx="32" fill="#101318"/>
+  <rect x="44" y="44" width="1192" height="432" rx="24" fill="#171B22" stroke="#2F3744" stroke-width="2"/>
+  <rect x="70" y="70" width="1140" height="380" rx="18" fill="#0D1117"/>
+  <rect x="70" y="70" width="1140" height="380" rx="18" stroke="#1F6FEB" stroke-width="2" opacity=".28"/>
+
+  <g opacity=".95">
+    <rect x="104" y="104" width="330" height="260" rx="16" fill="#151B23" stroke="#30363D"/>
+    <text x="132" y="150" fill="#E6EDF3" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="700">Claude</text>
+    <text x="132" y="190" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">Stop / Notification hooks</text>
+    <rect x="132" y="232" width="240" height="18" rx="9" fill="#30363D"/>
+    <rect x="132" y="268" width="190" height="18" rx="9" fill="#30363D"/>
+    <rect x="132" y="304" width="270" height="18" rx="9" fill="#30363D"/>
+  </g>
+
+  <g opacity=".95">
+    <rect x="474" y="104" width="330" height="260" rx="16" fill="#151B23" stroke="#30363D"/>
+    <text x="502" y="150" fill="#E6EDF3" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="700">Codex</text>
+    <text x="502" y="190" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">Permission / tool state hooks</text>
+    <rect x="502" y="232" width="245" height="18" rx="9" fill="#30363D"/>
+    <rect x="502" y="268" width="168" height="18" rx="9" fill="#30363D"/>
+    <rect x="502" y="304" width="230" height="18" rx="9" fill="#30363D"/>
+  </g>
+
+  <g>
+    <rect x="844" y="104" width="292" height="82" rx="18" fill="#1F232B" stroke="#F2CC60" stroke-width="4"/>
+    <circle cx="884" cy="145" r="14" fill="#F2CC60"/>
+    <text x="914" y="139" fill="#E6EDF3" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">Waiting</text>
+    <text x="914" y="165" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">needs your action</text>
+
+    <rect x="844" y="208" width="292" height="82" rx="18" fill="#1F232B" stroke="#3FB950" stroke-width="4"/>
+    <circle cx="884" cy="249" r="14" fill="#3FB950"/>
+    <text x="914" y="243" fill="#E6EDF3" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">Done</text>
+    <text x="914" y="269" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">task completed</text>
+
+    <rect x="844" y="312" width="292" height="82" rx="18" fill="#1F232B" stroke="#F85149" stroke-width="4"/>
+    <circle cx="884" cy="353" r="14" fill="#F85149"/>
+    <text x="914" y="347" fill="#E6EDF3" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">Error</text>
+    <text x="914" y="373" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">tool call failed</text>
+  </g>
+
+  <path d="M434 234H474" stroke="#8B949E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M804 234H844" stroke="#8B949E" stroke-width="3" stroke-linecap="round"/>
+  <text x="92" y="426" fill="#E6EDF3" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="700">cc-notify</text>
+  <text x="220" y="426" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">Visual and audible task alerts for AI coding agents on macOS</text>
+</svg>

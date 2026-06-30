@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+cc-notify-backups/
+*.bak
+*.tmp
+*.log
